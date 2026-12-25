@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Snehalata Joshi — Professor &amp; R&amp;D Coordinator | DYPCOEI, Pune</title>
+  <meta
+    name="description"
+    content="Editorial academic portfolio of Dr. Snehalata Joshi, Professor & R&D Coordinator in the Department of Electronics & Telecommunication Engineering (E&TC) at Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI), Pune."
+  />
+
+  <!-- Google Fonts: Merriweather & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* ==========================================================================
+       1. Design Tokens & Editorial Palette
+       ========================================================================== */
+    :root {
+      --bg-ivory: #FAF9F6;
+      --surface-white: #FFFFFF;
+      --surface-sage: #ECFDF5;
+      --ink-charcoal: #18181B;
+      --ink-secondary: #4B4B52;
+      --ink-muted: #6E6E77;
+      --accent-emerald: #047857;
+      --accent-emerald-deep: #065F46;
+      --border-hairline: #E2E0D8;
+      --border-strong: #C9C6BC;
+      --border-sage: #A7F3D0;
+
+      --font-serif: 'Merriweather', Georgia, 'Times New Roman', serif;
+      --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --container-max: 1180px;
+      --nav-height: 76px;
+      --radius-xs: 2px;
+      --radius-sm: 4px;
+      --transition-fast: 180ms ease;
+      --transition-smooth: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       2. Reset & Base Typography
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-ivory);
+      color: var(--ink-charcoal);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-ivory);
+      color: var(--ink-charcoal);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-emerald);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      background: var(--ink-charcoal);
+      color: var(--bg-ivory);
+      padding: 0.65rem 1.1rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      z-index: 1000;
+      border-radius: var(--radius-xs);
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(1.25rem, 4vw, 2.75rem);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ==========================================================================
+       3. Navigation Bar
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .nav-inner {
+      min-height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.28rem 0.62rem;
+      background-color: var(--accent-emerald);
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: var(--radius-xs);
+      flex-shrink: 0;
+      transition: background-color var(--transition-fast);
+    }
+
+    .brand:hover .brand-badge {
+      background-color: var(--accent-emerald-deep);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-charcoal);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-dept {
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      padding-block: 0.45rem;
+      transition: color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background-color: var(--accent-emerald);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform var(--transition-smooth);
+    }
+
+    .nav-link:hover {
+      color: var(--ink-charcoal);
+    }
+
+    .nav-link:hover::after,
+    .nav-link[aria-current="page"]::after {
+      transform: scaleX(1);
+    }
+
+    .nav-link[aria-current="page"] {
+      color: var(--accent-emerald-deep);
+      font-weight: 600;
+    }
+
+    .nav-toggle {
+      display: none;
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xs);
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--ink-charcoal);
+      transition: background-color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .nav-toggle:hover {
+      background-color: var(--surface-sage);
+      border-color: var(--accent-emerald);
+    }
+
+    .nav-toggle svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* ==========================================================================
+       4. Shared Editorial Utilities
+       ========================================================================== */
+    .editorial-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-emerald-deep);
+    }
+
+    .editorial-kicker::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background-color: var(--accent-emerald);
+      display: inline-block;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--ink-charcoal);
+      margin-bottom: 2.5rem;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .section-num {
+      font-family: var(--font-serif);
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--accent-emerald);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      color: var(--ink-charcoal);
+    }
+
+    .section-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent-emerald-deep);
+      transition: gap var(--transition-fast), color var(--transition-fast);
+    }
+
+    .section-link:hover {
+      color: var(--ink-charcoal);
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.5rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      border-radius: var(--radius-xs);
+      border: 1px solid transparent;
+      transition: all var(--transition-fast);
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-emerald);
+      color: #FFFFFF;
+      border-color: var(--accent-emerald);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-emerald-deep);
+      border-color: var(--accent-emerald-deep);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink-charcoal);
+      border-color: var(--ink-charcoal);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--surface-sage);
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald-deep);
+    }
+
+    /* ==========================================================================
+       5. Hero Section (Magazine-Style Editorial Layout)
+       ========================================================================== */
+    .hero {
+      padding-block: clamp(2.75rem, 6vw, 5.25rem) clamp(2.5rem, 5vw, 4rem);
+      border-bottom: 1px solid var(--border-hairline);
+      position: relative;
+    }
+
+    .hero-masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-bottom: 1rem;
+      margin-bottom: clamp(2rem, 4vw, 3.25rem);
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .hero-masthead strong {
+      color: var(--ink-charcoal);
+      font-weight: 600;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+      gap: clamp(2.25rem, 5vw, 4.75rem);
+      align-items: center;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.45rem, 5vw, 4.05rem);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--ink-charcoal);
+      margin-top: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-role {
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 1.55vw, 1.18rem);
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--accent-emerald-deep);
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-institution {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 1.85rem;
+    }
+
+    .hero-statement {
+      font-size: clamp(1.03rem, 1.3vw, 1.16rem);
+      line-height: 1.75;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+      padding-left: 1.25rem;
+      border-left: 3px solid var(--accent-emerald);
+      margin-bottom: 2rem;
+    }
+
+    .hero-statement em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--ink-charcoal);
+      font-size: 0.97em;
+    }
+
+    .research-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .tag-sage {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.85rem;
+      background-color: var(--surface-sage);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-xs);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-emerald-deep);
+      letter-spacing: 0.02em;
+    }
+
+    .tag-sage::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--accent-emerald);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    /* Framed Editorial Portrait */
+    .portrait-column {
+      justify-self: center;
+      width: 100%;
+      max-width: 410px;
+    }
+
+    .portrait-frame {
+      position: relative;
+      padding: 0.85rem;
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xs);
+      z-index: 1;
+    }
+
+    /* Offset sage backing plate for magazine editorial framing */
+    .portrait-frame::before {
+      content: "";
+      position: absolute;
+      inset: 14px -14px -14px 14px;
+      background-color: var(--surface-sage);
+      border: 1px solid var(--border-sage);
+      border-radius: var(--radius-xs);
+      z-index: -1;
+    }
+
+    .portrait-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background-color: #EAE8E1;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .portrait-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .portrait-frame:hover .portrait-media img {
+      transform: scale(1.025);
+    }
+
+    .portrait-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 0.9rem;
+      margin-top: 0.85rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .portrait-caption-name {
+      font-family: var(--font-serif);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink-charcoal);
+      line-height: 1.3;
+    }
+
+    .portrait-caption-meta {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: 0.15rem;
+    }
+
+    .portrait-ieee-mark {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-emerald-deep);
+      background-color: var(--surface-sage);
+      border: 1px solid var(--border-sage);
+      padding: 0.25rem 0.55rem;
+      border-radius: var(--radius-xs);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       6. Impact Metrics Grid
+       ========================================================================== */
+    .metrics-section {
+      padding-block: clamp(2.5rem, 5vw, 3.75rem);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .metrics-eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.35rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border-top: 2px solid var(--ink-charcoal);
+      border-bottom: 1px solid var(--border-hairline);
+      border-left: 1px solid var(--border-hairline);
+      background-color: var(--surface-white);
+    }
+
+    .metric-cell {
+      padding: 1.65rem 1.35rem;
+      border-right: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.55rem;
+      transition: background-color var(--transition-fast);
+    }
+
+    .metric-cell:hover {
+      background-color: var(--surface-sage);
+    }
+
+    .metric-cell--featured {
+      background-color: var(--surface-sage);
+    }
+
+    .metric-value {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 2.5vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--accent-emerald);
+    }
+
+    .metric-cell--featured .metric-value {
+      font-size: clamp(1.35rem, 1.9vw, 1.65rem);
+      color: var(--accent-emerald-deep);
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink-charcoal);
+      line-height: 1.3;
+    }
+
+    .metric-note {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       7. Academic Biography Section
+       ========================================================================== */
+    .biography-section {
+      padding-block: clamp(3.5rem, 7vw, 5.5rem);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .bio-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.45fr);
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    /* Credentials Ledger */
+    .credentials-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--accent-emerald);
+      padding: 1.85rem 1.75rem;
+    }
+
+    .credentials-heading {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-emerald-deep);
+      margin-bottom: 1.25rem;
+    }
+
+    .degree-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .degree-item {
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .degree-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .degree-badge {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-emerald-deep);
+      background-color: var(--surface-sage);
+      padding: 0.18rem 0.55rem;
+      border-radius: var(--radius-xs);
+      margin-bottom: 0.4rem;
+    }
+
+    .degree-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--ink-charcoal);
+      line-height: 1.35;
+    }
+
+    .degree-inst {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-top: 0.15rem;
+    }
+
+    .affiliation-block {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .affiliation-block strong {
+      display: block;
+      color: var(--ink-charcoal);
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Editorial Bio Prose */
+    .bio-prose p {
+      font-size: 1.03rem;
+      line-height: 1.82;
+      color: var(--ink-secondary);
+      margin-bottom: 1.35rem;
+    }
+
+    .bio-prose p:first-of-type::first-letter {
+      font-family: var(--font-serif);
+      font-size: 3.35rem;
+      font-weight: 700;
+      line-height: 0.86;
+      float: left;
+      padding-right: 0.6rem;
+      padding-top: 0.2rem;
+      color: var(--accent-emerald);
+    }
+
+    .bio-prose strong {
+      color: var(--ink-charcoal);
+      font-weight: 600;
+    }
+
+    .pull-quote {
+      margin-block: 2rem;
+      padding: 1.6rem 1.85rem;
+      background-color: var(--surface-sage);
+      border-left: 3px solid var(--accent-emerald);
+      border-top: 1px solid var(--border-sage);
+      border-right: 1px solid var(--border-sage);
+      border-bottom: 1px solid var(--border-sage);
+    }
+
+    .pull-quote blockquote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.06rem, 1.45vw, 1.22rem);
+      font-style: italic;
+      line-height: 1.6;
+      color: var(--ink-charcoal);
+    }
+
+    .pull-quote cite {
+      display: block;
+      margin-top: 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-style: normal;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-emerald-deep);
+    }
+
+    /* Research Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.15rem;
+      margin-top: 2rem;
+    }
+
+    .pillar-card {
+      padding: 1.25rem;
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-hairline);
+      border-top: 2px solid var(--ink-charcoal);
+      transition: border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .pillar-card:hover {
+      border-top-color: var(--accent-emerald);
+      transform: translateY(-2px);
+    }
+
+    .pillar-index {
+      font-family: var(--font-serif);
+      font-size: 0.78rem;
+      font-style: italic;
+      color: var(--accent-emerald);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .pillar-title {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink-charcoal);
+      margin-bottom: 0.45rem;
+      line-height: 1.3;
+    }
+
+    .pillar-desc {
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+
+    /* ==========================================================================
+       8. Recent Highlights Section
+       ========================================================================== */
+    .highlights-section {
+      padding-block: clamp(3.5rem, 7vw, 5.5rem);
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--border-hairline);
+      border-left: 1px solid var(--border-hairline);
+    }
+
+    .highlight-card {
+      padding: clamp(1.6rem, 3vw, 2.25rem);
+      background-color: var(--surface-white);
+      border-right: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      transition: background-color var(--transition-fast);
+    }
+
+    .highlight-card:hover {
+      background-color: var(--surface-sage);
+    }
+
+    .highlight-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.75rem;
+    }
+
+    .highlight-category {
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--accent-emerald-deep);
+      background-color: var(--surface-sage);
+      border: 1px solid var(--border-sage);
+      padding: 0.2rem 0.58rem;
+      border-radius: var(--radius-xs);
+    }
+
+    .highlight-card:hover .highlight-category {
+      background-color: #FFFFFF;
+    }
+
+    .highlight-date {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .highlight-title {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--ink-charcoal);
+    }
+
+    .highlight-desc {
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      flex: 1;
+    }
+
+    .highlight-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-emerald-deep);
+      margin-top: 0.35rem;
+      width: fit-content;
+      transition: gap var(--transition-fast);
+    }
+
+    .highlight-link:hover {
+      gap: 0.65rem;
+      color: var(--ink-charcoal);
+    }
+
+    /* Subtle Closing Editorial Banner */
+    .closing-strip {
+      margin-top: 3.5rem;
+      padding: clamp(1.75rem, 3.5vw, 2.5rem);
+      background-color: var(--surface-sage);
+      border: 1px solid var(--border-sage);
+      border-left: 4px solid var(--accent-emerald);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .closing-strip h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.15rem, 2vw, 1.45rem);
+      font-weight: 700;
+      color: var(--ink-charcoal);
+      margin-bottom: 0.35rem;
+    }
+
+    .closing-strip p {
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+    }
+
+    /* ==========================================================================
+       9. Minimal Editorial Footer
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--ink-charcoal);
+      color: #E4E4E7;
+      padding-block: 3.25rem 2rem;
+      margin-top: auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .footer-brand .brand-badge {
+      background-color: var(--accent-emerald);
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .footer-tagline {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: #B4B4BC;
+      max-width: 40ch;
+    }
+
+    .footer-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6EE7B7;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .footer-links a {
+      font-size: 0.88rem;
+      color: #D4D4D8;
+      transition: color var(--transition-fast);
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-address {
+      font-style: normal;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: #D4D4D8;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-top: 1.5rem;
+      font-size: 0.82rem;
+      color: #A1A1AA;
+    }
+
+    .footer-credit {
+      color: #D4D4D8;
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       10. Responsive Breakpoints
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .metrics-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .metric-cell {
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .metric-cell:nth-child(4) {
+        grid-column: span 1;
+      }
+
+      .metric-cell:nth-child(5) {
+        grid-column: span 2;
+      }
+
+      .bio-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .pillars-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 860px) {
+      .brand-dept {
+        display: none;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .portrait-column {
+        order: -1;
+        max-width: 340px;
+      }
+
+      .portrait-frame::before {
+        inset: 10px -10px -10px 10px;
+      }
+
+      .highlights-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-ivory);
+        border-bottom: 1px solid var(--border-strong);
+        padding: 1rem clamp(1.25rem, 4vw, 2.75rem) 1.5rem;
+        display: none;
+      }
+
+      .nav-menu.is-open {
+        display: block;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+      }
+
+      .nav-link {
+        display: block;
+        width: 100%;
+        padding-block: 0.65rem;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .nav-links li:last-child .nav-link {
+        border-bottom: none;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .metric-cell:nth-child(4),
+      .metric-cell:nth-child(5) {
+        grid-column: auto;
+      }
+
+      .metric-cell:nth-child(5) {
+        grid-column: 1 / -1;
+      }
+
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== Navigation Header ===================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Dr. Snehalata Joshi — DYPCOEI Home">
+        <span class="brand-badge">DYPCOEI</span>
+        <span class="brand-text">
+          <span class="brand-name">Dr. Snehalata Joshi</span>
+          <span class="brand-dept">Electronics &amp; Telecommunication Engineering</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+        id="navToggle"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-navigation" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link" aria-current="page">Overview</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="projects-events.html" class="nav-link">Projects &amp; Events</a></li>
+          <li><a href="connect.html" class="nav-link">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================== Magazine-Style Hero ===================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-masthead">
+          <span><strong>Faculty Profile</strong> &nbsp;&middot;&nbsp; Dept. of E&amp;TC Engineering</span>
+          <span>Dr. D. Y. Patil College of Engineering and Innovation, Pune</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="editorial-kicker">Academic &amp; Research Portfolio</span>
+            <h1 id="hero-heading" class="hero-title">Dr. Snehalata Joshi</h1>
+            <p class="hero-role">
+              Professor &amp; R&amp;D Coordinator, Department of Electronics &amp; Telecommunication Engineering (E&amp;TC)
+            </p>
+            <p class="hero-institution">
+              Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI), Pune &middot; Senior Member, IEEE
+            </p>
+
+            <p class="hero-statement">
+              Advancing energy-aware engineering at the intersection of
+              <em>Low-Power VLSI</em> architectures, resilient <em>Industrial IoT</em> telemetry,
+              and intelligent <em>Biomedical Signal Processing</em>—translating silicon-level
+              innovation and adaptive algorithms into dependable systems for industry and human health.
+            </p>
+
+            <div class="research-tags" aria-label="Core research domains">
+              <span class="tag-sage">Low-Power VLSI</span>
+              <span class="tag-sage">Industrial IoT</span>
+              <span class="tag-sage">Biomedical Signal Processing</span>
+            </div>
+
+            <div class="hero-actions">
+              <a href="publications.html" class="btn btn-primary">Explore Publications</a>
+              <a href="connect.html" class="btn btn-outline">Academic Collaboration</a>
+            </div>
+          </div>
+
+          <figure class="portrait-column">
+            <div class="portrait-frame">
+              <div class="portrait-media">
+                <img
+                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                  alt="Portrait of Dr. Snehalata Joshi, Professor and R&amp;D Coordinator in Electronics and Telecommunication Engineering"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="portrait-caption">
+                <div>
+                  <span class="portrait-caption-name">Dr. Snehalata Joshi</span>
+                  <span class="portrait-caption-meta">Ph.D. (COEP Pune) &middot; DYPCOEI, Pune</span>
+                </div>
+                <span class="portrait-ieee-mark">IEEE Senior</span>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Impact Metrics Grid ===================== -->
+    <section class="metrics-section" aria-labelledby="metrics-heading">
+      <div class="container">
+        <div class="metrics-eyebrow">
+          <h2 id="metrics-heading" style="font-size: inherit; font-weight: inherit; letter-spacing: inherit;">
+            Academic Impact &amp; Standing
+          </h2>
+          <span>Verified Faculty Profile</span>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <span class="metric-value">15+</span>
+            <span class="metric-label">Years Experience</span>
+            <span class="metric-note">Teaching, curriculum design &amp; R&amp;D leadership</span>
+          </div>
+
+          <div class="metric-cell">
+            <span class="metric-value">14</span>
+            <span class="metric-label">H-Index</span>
+            <span class="metric-note">Indexed peer-reviewed research impact</span>
+          </div>
+
+          <div class="metric-cell">
+            <span class="metric-value">480+</span>
+            <span class="metric-label">Citations</span>
+            <span class="metric-note">VLSI, embedded IoT &amp; signal processing</span>
+          </div>
+
+          <div class="metric-cell">
+            <span class="metric-value">2</span>
+            <span class="metric-label">Books Published</span>
+            <span class="metric-note">Academic monographs &amp; reference texts</span>
+          </div>
+
+          <div class="metric-cell metric-cell--featured">
+            <span class="metric-value">Senior Member</span>
+            <span class="metric-label">IEEE</span>
+            <span class="metric-note">Recognized for sustained professional contributions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Academic Biography ===================== -->
+    <section class="biography-section" aria-labelledby="biography-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-num">01</span>
+            <h2 id="biography-heading" class="section-title">Academic Biography</h2>
+          </div>
+          <a href="projects-events.html" class="section-link">View R&amp;D Initiatives &rarr;</a>
+        </div>
+
+        <div class="bio-layout">
+          <!-- Left Ledger: Qualifications -->
+          <aside class="credentials-card" aria-label="Academic Qualifications">
+            <h3 class="credentials-heading">Academic Qualifications</h3>
+            <ul class="degree-list">
+              <li class="degree-item">
+                <span class="degree-badge">Ph.D.</span>
+                <p class="degree-title">VLSI &amp; Embedded Systems</p>
+                <p class="degree-inst">College of Engineering Pune (COEP Pune)</p>
+              </li>
+              <li class="degree-item">
+                <span class="degree-badge">M.E.</span>
+                <p class="degree-title">Digital Systems</p>
+                <p class="degree-inst">Pune Institute of Computer Technology (PICT Pune)</p>
+              </li>
+              <li class="degree-item">
+                <span class="degree-badge">B.E.</span>
+                <p class="degree-title">Electronics Engineering</p>
+                <p class="degree-inst">Undergraduate Honors in Electronics &amp; Circuits</p>
+              </li>
+            </ul>
+
+            <div class="affiliation-block">
+              <strong>Current Appointment</strong>
+              Professor &amp; R&amp;D Coordinator<br />
+              Department of E&amp;TC Engineering<br />
+              Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI), Varale, Talegaon, Pune
+            </div>
+          </aside>
+
+          <!-- Right Column: Editorial Narrative -->
+          <div class="bio-prose">
+            <p>
+              With over fifteen years of dedicated teaching, academic leadership, and applied research,
+              <strong>Dr. Snehalata Joshi</strong> serves as Professor and R&amp;D Coordinator in the
+              Department of Electronics &amp; Telecommunication Engineering (E&amp;TC) at
+              Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI), Pune. Her scholarly
+              journey builds upon foundational training in Electronics Engineering, a Master&rsquo;s in
+              Digital Systems from PICT Pune, and a Doctorate in VLSI &amp; Embedded Systems from COEP Pune.
+            </p>
+
+            <p>
+              As an institutional R&amp;D Coordinator and <strong>Senior Member of IEEE</strong>, she
+              steers faculty research culture, interdisciplinary laboratory mentoring, and industry-aligned
+              student innovation. Her publication record—comprising peer-reviewed journal articles,
+              international conference proceedings, and two authored books—has garnered over
+              480 citations with an H-index of 14.
+            </p>
+
+            <div class="pull-quote">
+              <blockquote>
+                &ldquo;Meaningful engineering emerges when rigorous low-power hardware design meets
+                real-world context—whether monitoring industrial machinery at the edge or interpreting
+                vital physiological signals with clinical clarity.&rdquo;
+              </blockquote>
+              <cite>Research Philosophy &middot; Dr. Snehalata Joshi</cite>
+            </div>
+
+            <div class="pillars-grid" aria-label="Primary research pillars">
+              <article class="pillar-card">
+                <span class="pillar-index">Focus I</span>
+                <h3 class="pillar-title">Low-Power VLSI</h3>
+                <p class="pillar-desc">
+                  Energy-efficient CMOS design, leakage-reduction techniques, and optimized
+                  FPGA/ASIC hardware accelerators.
+                </p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-index">Focus II</span>
+                <h3 class="pillar-title">Industrial IoT</h3>
+                <p class="pillar-desc">
+                  Ultra-low-power sensor nodes, reliable edge telemetry, and predictive condition
+                  monitoring for smart manufacturing.
+                </p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-index">Focus III</span>
+                <h3 class="pillar-title">Biomedical Signal Processing</h3>
+                <p class="pillar-desc">
+                  Adaptive denoising, feature extraction, and real-time embedded classification
+                  for wearable ECG and EEG systems.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Recent Highlights ===================== -->
+    <section class="highlights-section" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-num">02</span>
+            <h2 id="highlights-heading" class="section-title">Recent Highlights</h2>
+          </div>
+          <a href="publications.html" class="section-link">Full Archive &rarr;</a>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="highlight-category">Publication</span>
+              <span class="highlight-date">2026</span>
+            </div>
+            <h3 class="highlight-title">
+              Low-Power Adaptive Filtering Architecture for Wearable Biomedical Telemetry
+            </h3>
+            <p class="highlight-desc">
+              Explores hardware-software co-design strategies to minimize dynamic power dissipation
+              in continuous ambulatory ECG denoising nodes using reconfigurable digital blocks.
+            </p>
+            <a href="publications.html" class="highlight-link">Read in Publications &rarr;</a>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="highlight-category">R&amp;D Leadership</span>
+              <span class="highlight-date">2026</span>
+            </div>
+            <h3 class="highlight-title">
+              Industrial IoT &amp; Edge Intelligence Laboratory Initiative at DYPCOEI
+            </h3>
+            <p class="highlight-desc">
+              Coordinating interdisciplinary faculty and undergraduate teams to prototype resilient
+              sensor-to-cloud monitoring testbeds tailored for Pune&rsquo;s manufacturing belt.
+            </p>
+            <a href="projects-events.html" class="highlight-link">Explore Projects &amp; Events &rarr;</a>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="highlight-category">Authored Book</span>
+              <span class="highlight-date">Academic Monograph</span>
+            </div>
+            <h3 class="highlight-title">
+              Published Textbook &amp; Reference Series in Digital Systems &amp; VLSI Design
+            </h3>
+            <p class="highlight-desc">
+              Two published engineering books bridging foundational CMOS principles, synthesis
+              workflows, and embedded system integration for undergraduate and postgraduate learners.
+            </p>
+            <a href="publications.html" class="highlight-link">View Books &amp; Chapters &rarr;</a>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-meta">
+              <span class="highlight-category">IEEE &amp; Mentorship</span>
+              <span class="highlight-date">Ongoing</span>
+            </div>
+            <h3 class="highlight-title">
+              Faculty Development Workshops &amp; Peer-Review Service as IEEE Senior Member
+            </h3>
+            <p class="highlight-desc">
+              Leading technical seminars on research methodology, low-power chip verification, and
+              outcome-based innovation while mentoring early-career researchers and thesis scholars.
+            </p>
+            <a href="projects-events.html" class="highlight-link">See Events &amp; Talks &rarr;</a>
+          </article>
+        </div>
+
+        <div class="closing-strip">
+          <div>
+            <h3>Open to Research Collaboration &amp; Thesis Supervision</h3>
+            <p>
+              Prospective doctoral scholars, industry partners, and conference organizers are welcome
+              to reach out for collaborative projects, keynote invitations, and technical review inquiries.
+            </p>
+          </div>
+          <a href="connect.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Minimal Editorial Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-badge">DYPCOEI</span>
+            <span class="footer-brand-name">Dr. Snehalata Joshi</span>
+          </div>
+          <p class="footer-tagline">
+            Professor &amp; R&amp;D Coordinator, Department of Electronics &amp; Telecommunication
+            Engineering (E&amp;TC). Researching Low-Power VLSI, Industrial IoT, and Biomedical
+            Signal Processing.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="projects-events.html">Projects &amp; Events</a></li>
+            <li><a href="connect.html">Connect</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Campus Address</h2>
+          <address class="footer-address">
+            Dr. D. Y. Patil College of Engineering and Innovation (DYPCOEI)<br />
+            Varale, Talegaon, Pune<br />
+            Maharashtra, India
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Dr. Snehalata Joshi &middot; DYPCOEI, Pune</span>
+        <span class="footer-credit">Designed by DYPCOEI Incubation Center</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('navToggle');
+      const menu = document.getElementById('primary-navigation');
+      if (!toggle || !menu) return;
+
+      toggle.addEventListener('click', function () {
+        const isOpen = menu.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    })();
+  </script>
+</body>
+</html>
